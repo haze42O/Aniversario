@@ -101,7 +101,7 @@ function showSignature() {
     dedication.appendChild(signature);
   }
   let firma = getURLParam('firma');
-  signature.textContent = firma ? decodeURIComponent(firma) : "firma; JT";
+  signature.textContent = firma ? decodeURIComponent(firma) : "Att; Jaime 07-12-2024";
   signature.classList.add('visible');
 }
 
